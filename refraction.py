@@ -40,7 +40,11 @@ class JeuRefrAction:
     FIN_TOUR = 1
     FIN_PARTIE = 2
 
+    # Nombre de tours dans une partie
+    NOMBRE_TOURS = 3
+
     def __init__(self, vue: RefrAction):
+        # TODO : initialiser les attributs du jeu, dont self.etat
         pass
 
     def nouveau_tour(self):
@@ -112,11 +116,11 @@ class JeuRefrAction:
 
         @staticmethod
         def ethanol():
-            return JeuRefrAction.Milieu(1.36, "Ethanol", QColor(91, 91, 140))
+            return JeuRefrAction.Milieu(1.36, "Éthanol", QColor(91, 91, 140))
 
         @staticmethod
         def glycerine():
-            return JeuRefrAction.Milieu(1.47, "Glycerine", QColor(108, 115, 29))
+            return JeuRefrAction.Milieu(1.47, "Glycérine", QColor(108, 115, 29))
 
         @staticmethod
         def diamant():

@@ -119,7 +119,19 @@ Le calcul peut être fait manuellement ou avec `numpy`.
   - `QAction` « Quitter », avec le raccourci `Ctrl+Q`.
 - Menu **Aide** : `QAction` « À propos », qui ouvre un `QMessageBox.about()` affichant le nom de l'application, la version (1.0), les membres de l'équipe et le Cégep de Saint-Hyacinthe.
 - La source et la cible peuvent être remplacées par des images, centrées sur leur position.
-- Les captures d'écran fournies sont **à titre indicatif** : votre rendu doit être au moins aussi clair et soigné.
+- Votre rendu doit être au moins aussi clair et soigné que les captures d'écran ci-dessous.
+
+### Captures d'écran
+
+> ⚠️ **Ces captures proviennent d'une ancienne version du jeu. Elles sont fournies à titre indicatif seulement : les consignes ont changé depuis.** En cas de différence, l'énoncé a toujours priorité (titre de la fenêtre, taille du canevas, position de la division, calcul du score, etc.).
+
+**Début de tour**
+
+![Début de tour (ancienne version)](images/Refraction_debut_tour.png)
+
+**Fin de tour**
+
+![Fin de tour (ancienne version)](images/Refraction_fin_tour.png)
 
 ## Méthodes à implémenter
 
